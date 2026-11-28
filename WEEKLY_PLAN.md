@@ -1,18 +1,22 @@
 # Weekly execution plan
 
-## Current task (27 Nov 2026)
+## Current task (28 Nov 2026)
 - [x] CS50P setup (user-reported)
-- [x] Week 0 lecture (user-reported)
-- [ ] Confirm all five Week 0 assignments submitted and passing in [gradebook](https://cs50.me/cs50p)
-- [ ] Then start [Week 1: Conditionals](https://cs50.harvard.edu/python/weeks/1/)
+- [x] Week 0: Functions and Variables (gradebook screenshot)
+- [x] Week 1: Conditionals (gradebook screenshot)
+- [ ] Watch [Week 2: Loops](https://cs50.harvard.edu/python/weeks/2/)
+- [ ] Complete and submit [Problem Set 2](https://cs50.harvard.edu/python/psets/2/) independently
+- [ ] Confirm Week 2 completion in gradebook
+
+Suggested next target: 6 Dec 2026. Original weekly targets below retained as a baseline; Week 1 completed early. Keep the existing administrative actions and shift course milestones only as progress warrants.
 
 ## Weekly objectives
 
 | Week (2026–27) | Main objective | Small administrative action |
 |---|---|---|
-| 24–29 Nov | Week 0 functions and variables + problem set | Verify submission |
-| 30 Nov–6 Dec | Week 1 conditionals + problem set | Follow JPMorgan / confirm existing interest |
-| 7–13 Dec | Week 2 loops + problem set | Check RAL research projects |
+| 24–29 Nov | Week 0 functions and variables + problem set — complete by 28 Nov | Submission confirmed via supplied screenshot |
+| 30 Nov–6 Dec | Week 1 — already complete; advance to Week 2 loops | Follow JPMorgan / confirm existing interest |
+| 7–13 Dec | Week 2 original target / catch-up or Week 3 if ready | Check RAL research projects |
 | 14–20 Dec | Week 3 exceptions + problem set | Choose research question |
 | 21–27 Dec | Week 4 libraries + problem set | Flexible holiday pace |
 | 28 Dec–3 Jan | Week 5 unit tests + problem set | Prepare NPL application |
