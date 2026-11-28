@@ -3,9 +3,10 @@
 ## Purpose
 Build genuine subject expertise and demonstrable achievements for selective UK university courses and future research, finance and technology opportunities. Target academic relevance rather than certificate volume.
 
-## State (2026-11-27)
-- Current objective: verify CS50P Week 0 submissions. Lecture and account setup reported complete; Tip Calculator code reviewed as logically correct, but final checker/submission status is not confirmed.
-- Next: CS50P Week 1, then follow the weekly plan.
+## State (2026-11-28)
+- CS50P Weeks 0 and 1 completed; supplied gradebook screenshot shows 2 of 10 weeks complete and all ten associated assignments checked. Screenshot reviewed in conversation, not independently accessed online.
+- Current objective: CS50P Week 2 (Loops), lecture and problem set. Suggested target 6 Dec 2026, flexible.
+- Week 1 finished ahead of the original 6 Dec target; preserve original timetable for comparison. Do not accelerate other obligations unnecessarily.
 - UKAIO paid papers deprioritized; free UKOAI is a possible future competition, pending eligibility and registration confirmation.
 - Upcoming research applications: NPL and Rutherford Appleton Laboratory in January 2027 (verify dates).
 - School-organised competitions are calendar events, not independent applications.
