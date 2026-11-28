@@ -14,12 +14,21 @@ Fees and requirements not rechecked; verify official sites. Silver is not necess
 ## CS50P progress
 - [x] Account/environment setup (reported)
 - [x] Week 0 lecture (reported)
-- [ ] Indoor Voice: submission reported, gradebook not inspected
-- [ ] Playback Speed: code reviewed, submission unconfirmed
-- [ ] Making Faces: worked through parameters/returns, submission unconfirmed
-- [ ] Einstein: calculation reviewed and output format discussed, submission unconfirmed
-- [ ] Tip Calculator: corrected code reviewed, submission unconfirmed
-- [ ] Week 1: Conditionals
+- [x] Week 0: Functions and Variables — all five exercises complete (supplied gradebook screenshot, 28 Nov 2026)
+  - [x] Indoor Voice
+  - [x] Playback Speed
+  - [x] Making Faces
+  - [x] Einstein
+  - [x] Tip Calculator
+- [x] Week 1: Conditionals — all five exercises complete (same screenshot)
+  - [x] Deep Thought
+  - [x] Home Federal Savings Bank
+  - [x] File Extensions
+  - [x] Math Interpreter
+  - [x] Meal Time
+
+Course progress: 2 of 10 weeks completed as shown in supplied screenshot; no numerical assignment grades, screenshot, or private links stored here. Final project and certificate not yet completed.
+
 - [ ] Week 2: Loops
 - [ ] Week 3: Exceptions
 - [ ] Week 4: Libraries
