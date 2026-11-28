@@ -5,7 +5,7 @@ Keep this a factual register, not a target CV. Public-safe entries only. Do not 
 | Item | State | Evidence |
 |---|---|---|
 | Career planning roadmap | Completed | Repository documents |
-| CS50P learning | In progress | Setup and Week 0 lecture user-reported; submissions not fully confirmed |
+| CS50P learning | In progress | Weeks 0–1 completed; supplied gradebook screenshot reviewed 28 Nov 2026; certificate pending |
 | National competitions | Planned | See COMPETITIONS.md |
 | Research project / CREST | Planned | See RESEARCH.md |
 | Future placements | Planned | See OPPORTUNITIES.md |
