@@ -3,12 +3,12 @@
 2026–2028 | UK academic enrichment, research, computing and career preparation.
 
 ## Current objective
-**Finish CS50P Week 0:** confirm all five submissions in the gradebook, especially Tip Calculator. Then begin Week 1 (Conditionals).
+**CS50P Week 2 — Loops.** Weeks 0 and 1 completed, supported by a supplied gradebook screenshot (28 Nov 2026). Course progress: 2 of 10 weeks; final project and certificate remain outstanding.
 
 | Next action | Target |
 |---|---|
-| Verify Week 0 submissions | Now |
-| CS50P Week 1 | 30 Nov–6 Dec 2026 |
+| CS50P Week 2 lecture and problem set | Next; flexible target 6 Dec 2026 |
+| CS50P Weeks 0–1 | Completed by 28 Nov 2026 |
 | Follow JPMorgan opportunities / confirm existing registration | Early December |
 | Check Rutherford Appleton Laboratory projects | December |
 | Prepare NPL application | Before January 2027 |
